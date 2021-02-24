@@ -20,7 +20,8 @@
 [Shurub](https://github.com/igorshurub/PhotoLife/wiki/Shurub)
 
 [Samsonov](https://github.com/igorshurub/PhotoLife/wiki/Samsonov)
-[Zadnepryanskaya]
+
+[Zadnepryanskaya](https://github.com/igorshurub/PhotoLife/wiki/Zadnepryanskaya)
 [Ekgardt]
 [Kucher]
 
