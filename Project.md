@@ -19,7 +19,7 @@
 ## Команда проекта:
 [Shurub](https://github.com/igorshurub/PhotoLife/wiki/Shurub)
 
-[Samsonov]
+[Samsonov](https://github.com/igorshurub/PhotoLife/wiki/Samsonov)
 [Zadnepryanskaya]
 [Ekgardt]
 [Kucher]
