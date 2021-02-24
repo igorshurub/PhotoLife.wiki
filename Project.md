@@ -22,7 +22,8 @@
 [Samsonov](https://github.com/igorshurub/PhotoLife/wiki/Samsonov)
 
 [Zadnepryanskaya](https://github.com/igorshurub/PhotoLife/wiki/Zadnepryanskaya)
-[Ekgardt]
+
+[Ekgardt](https://github.com/igorshurub/PhotoLife/wiki/Ekgardt)
 [Kucher]
 
 
