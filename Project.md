@@ -24,6 +24,7 @@
 [Zadnepryanskaya](https://github.com/igorshurub/PhotoLife/wiki/Zadnepryanskaya)
 
 [Ekgardt](https://github.com/igorshurub/PhotoLife/wiki/Ekgardt)
-[Kucher]
+
+[Kucher](https://github.com/igorshurub/PhotoLife/wiki/Kucher)
 
 
