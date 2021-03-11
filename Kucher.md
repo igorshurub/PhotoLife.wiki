@@ -12,4 +12,4 @@
 
 3. Создание описания UseCase диаграммы
 
-4. Участие в создании d
+4. Помощь в создании [Docker](https://hub.docker.com/repository/docker/photolife/first_docker)
