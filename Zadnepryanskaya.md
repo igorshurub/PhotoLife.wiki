@@ -16,4 +16,4 @@
 
 5. Создание [Docker](https://hub.docker.com/repository/docker/photolife/first_docker)
 
-6. Создание Qt интерфейса приложения
+6. Помощь в создании Qt интерфейса приложения
