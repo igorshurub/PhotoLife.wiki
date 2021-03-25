@@ -15,3 +15,5 @@
 4. Создание описания UseCase диаграммы
 
 5. Создание [Docker](https://hub.docker.com/repository/docker/photolife/first_docker)
+
+6. Создание Qt интерфейса приложения
