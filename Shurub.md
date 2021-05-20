@@ -28,7 +28,7 @@ Cделал:
 
 12. Создание блок-схем алгоритмов
 
-13. Помощь в интегрировании сервера в Docker
+13. [Помощь в интегрировании сервера в Docker](https://hub.docker.com/repository/docker/photolife/server_photolife)
 
 14. Создание Unit test
  
