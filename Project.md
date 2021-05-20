@@ -97,4 +97,6 @@
 
 ### [Docker g++](https://hub.docker.com/repository/docker/photolife/first_docker)
 
+### [Блок схемы алгоритмов](https://hub.docker.com/repository/docker/photolife/first_docker)
+
 
