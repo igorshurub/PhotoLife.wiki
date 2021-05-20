@@ -34,6 +34,6 @@
 
 14. Помощь в создании блок-схем алгоритмов
 
-15. Интегрирование сервера приложения в Docker
+15. [Интегрирование сервера приложения в Docker](https://hub.docker.com/repository/docker/photolife/server_photolife)
 
 16. Создание Unit test
