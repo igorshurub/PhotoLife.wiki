@@ -33,5 +33,7 @@ Cделал:
 14. Создание Unit test
 
 15. Написание комментариев на каждые 10 строк в коде
+
+16. [Написание документа "Стратегия тестирования"](https://github.com/igorshurub/PhotoLife/blob/master/Strategia_testirovania_new.xlsx)
  
 
