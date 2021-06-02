@@ -23,3 +23,5 @@
 8. Помощь в создании и настройки TCP сервера
 
 9. Создание Unit test
+
+10. [Написание документа "Стратегия тестирования"](https://github.com/igorshurub/PhotoLife/blob/master/Strategia_testirovania_new.xlsx)
